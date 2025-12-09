@@ -7,7 +7,6 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-auth.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-firestore.js";
 
-// TODO: Replace with your project's config (from Firebase console)
 const firebaseConfig = {
   apiKey: "AIzaSyBV4cl0ESnPCR2EtQQuT6TDQB6zvw6KiUE",
   authDomain: "time-tracking-web-applic-f14cc.firebaseapp.com",

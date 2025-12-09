@@ -48,7 +48,7 @@ function getAuthErrorMessage(err, mode) {
   }
 }
 
-/**
+/*
  * Auth logic for index.html (login/signup + redirect if already logged in)
  */
 export function initAuthForIndex() {
@@ -133,7 +133,7 @@ export function initAuthForIndex() {
   });
 }
 
-/**
+/*
  * Auth logic for app.html (protect page + show user + logout)
  */
 export function initAuthForApp() {
